@@ -1,0 +1,37 @@
+.container{
+  display: flex;
+  min-height: 100vh;
+gap: 200px;
+}
+.background{
+  width: 480px;
+ 
+}
+.imag1{
+  height: 100vh;
+}
+.right{
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+.p1{
+  font-size: 0.8rem;
+  color: rgb(132, 132, 195);
+}
+label{
+  font-size: 1rem;
+margin-top: 10px;
+}
+#input{
+  border: 2px solid green;
+ width: 400px;
+ height: 5vh;
+}
+
+#input1{
+  border: 2px solid green;
+ width: 400px;
+ height: 5vh;
+}
